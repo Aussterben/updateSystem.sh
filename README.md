@@ -10,7 +10,7 @@ Este script tiene la función de descargar herramientas
 
 -u) → Actualiza y upgradea el sistema [update y upgrade].
 	
--i) → Te da información sobre los comandos usados en los parámetros.
+-i) → Te da información sobre los parámetros.
 	
 -h) → El panel de ayuda.
 
